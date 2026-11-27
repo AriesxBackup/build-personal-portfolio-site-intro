@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Long Field — Mara Vestergaard</title>
+    <meta
+      name="description"
+      content="The Long Field, Denmark and northern Germany, 2019–2025. Six years of the same flat country, in every month it has. Photographs by Mara Vestergaard."
+    />
+    <link rel="canonical" href="https://maravestergaard.dk/series/field.html" />
+    <meta name="theme-color" content="#F4EFFF" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Mara Vestergaard" />
+    <meta property="og:url" content="https://maravestergaard.dk/series/field.html" />
+    <meta property="og:title" content="The Long Field — Denmark and northern Germany, 2019–2025" />
+    <meta
+      property="og:description"
+      content="Six years of the same flat country, in every month it has. A series by Mara Vestergaard."
+    />
+    <meta property="og:image" content="https://maravestergaard.dk/assets/img/field/cover-1000.webp" />
+    <meta property="og:image:width" content="1000" />
+    <meta property="og:image:height" content="1250" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://maravestergaard.dk/assets/img/field/cover-1000.webp" />
+
+    <link rel="icon" href="../assets/art/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="../assets/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+    <script src="../assets/js/content.js" defer></script>
+    <script src="../assets/js/enquiry.js" defer></script>
+    <script>
+      window.SERIES_SLUG = "field";
+    </script>
+    <script src="../assets/js/series.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="../index.html" aria-label="Mara Vestergaard — home">
+          <span class="brand-mark" aria-hidden="true">MV</span>
+          <span class="brand-text">
+            <span class="brand-name">Mara Vestergaard</span>
+            <span class="brand-role">Photographer</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="../index.html#work">Work</a>
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#contact">Contact</a>
+          <a class="btn btn--primary nav-cta" href="#print">Print enquiry</a>
+        </nav>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Open menu"
+        >
+          <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span></span>
+          Menu
+        </button>
+      </div>
+
+      <div class="mobile-nav" id="mobile-nav" hidden>
+        <a href="../index.html#work">Work</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+        <a class="btn btn--primary" href="#print">Print enquiry</a>
+      </div>
+    </header>
+
+    <main class="series-main" id="main">
+      <div class="wrap">
+        <header class="series-head" id="series-head"></header>
+
+        <div class="series-frames" id="series-frames"></div>
+
+        <section class="print-panel" id="print" aria-labelledby="print-title">
+          <div class="print-grid">
+            <div>
+              <p class="eyebrow">Prints</p>
+              <h2 id="print-title">Print enquiry</h2>
+              <p class="print-intro" id="print-intro"></p>
+              <ul class="print-sizes" id="print-sizes"></ul>
+              <p class="print-note" id="print-note"></p>
+            </div>
+
+            <form class="enquiry-form" id="print-form" novalidate>
+              <div class="field">
+                <label for="print-name">Your name</label>
+                <input id="print-name" name="name" type="text" autocomplete="name" required />
+              </div>
+              <div class="field">
+                <label for="print-email">Email</label>
+                <input id="print-email" name="email" type="email" autocomplete="email" required />
+              </div>
+              <div class="field field--wide">
+                <label for="print-message" id="print-message-label">Which frame, and what size?</label>
+                <textarea id="print-message" name="message" rows="4" required></textarea>
+              </div>
+              <div class="field field--honeypot" aria-hidden="true">
+                <label for="print-company">Company</label>
+                <input id="print-company" name="company" type="text" tabindex="-1" autocomplete="off" />
+              </div>
+              <div class="field field--wide form-actions">
+                <button class="btn btn--primary" type="submit">Ask about a print</button>
+              </div>
+              <p class="form-status" id="print-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </section>
+
+        <nav class="series-nav" id="series-nav" aria-label="Series"></nav>
+
+        <section class="series-credits" aria-labelledby="series-credits-title">
+          <h2 class="eyebrow" id="series-credits-title">Photography credits</h2>
+          <ul id="series-credits-list"></ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>© <span id="year"></span> Mara Vestergaard</p>
+        <p>Placeholder photographs, licensed from Wikimedia Commons contributors and used with credit.</p>
+      </div>
+    </footer>
+  </body>
+</html>

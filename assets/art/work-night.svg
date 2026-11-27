@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="Night street artwork">
+  <defs>
+    <linearGradient id="nSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2E1B63"/>
+      <stop offset="0.6" stop-color="#1B0F42"/>
+      <stop offset="1" stop-color="#120829"/>
+    </linearGradient>
+    <radialGradient id="cityHaze" cx="0.5" cy="0.55" r="0.65">
+      <stop offset="0" stop-color="#7A54FF" stop-opacity="0.45"/>
+      <stop offset="0.6" stop-color="#7A54FF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#7A54FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nStreet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2C1A63"/>
+      <stop offset="1" stop-color="#140A30"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFD894"/>
+      <stop offset="0.35" stop-color="#FFC96B" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#FFC96B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nVig" cx="0.5" cy="0.4" r="0.8">
+      <stop offset="0.45" stop-color="#0A0418" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0A0418" stop-opacity="0.55"/>
+    </radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="g3">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" seed="4"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.2"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1500" fill="url(#nSky)"/>
+  <rect width="1200" height="1000" fill="url(#cityHaze)"/>
+
+  <g fill="#120A28">
+    <rect x="-20" y="180" width="360" height="780"/>
+    <rect x="360" y="330" width="240" height="630"/>
+    <rect x="720" y="240" width="220" height="720"/>
+    <rect x="960" y="120" width="260" height="840"/>
+  </g>
+
+  <g fill="#FFC96B" opacity="0.92">
+    <rect x="60" y="280" width="52" height="70" rx="4"/>
+    <rect x="150" y="286" width="52" height="70" rx="4"/>
+    <rect x="60" y="410" width="52" height="70" rx="4"/>
+    <rect x="150" y="560" width="52" height="70" rx="4"/>
+    <rect x="410" y="430" width="46" height="64" rx="4"/>
+    <rect x="500" y="430" width="46" height="64" rx="4"/>
+    <rect x="500" y="590" width="46" height="64" rx="4"/>
+    <rect x="790" y="360" width="44" height="60" rx="4"/>
+    <rect x="862" y="360" width="44" height="60" rx="4"/>
+    <rect x="790" y="520" width="44" height="60" rx="4"/>
+    <rect x="1020" y="250" width="48" height="66" rx="4"/>
+    <rect x="1110" y="250" width="48" height="66" rx="4"/>
+    <rect x="1020" y="400" width="48" height="66" rx="4"/>
+  </g>
+
+  <g fill="#FFB3D9" opacity="0.85">
+    <rect x="150" y="410" width="52" height="70" rx="4"/>
+    <rect x="410" y="590" width="46" height="64" rx="4"/>
+    <rect x="862" y="520" width="44" height="60" rx="4"/>
+    <rect x="1110" y="400" width="48" height="66" rx="4"/>
+  </g>
+
+  <circle cx="600" cy="860" r="170" fill="url(#lamp)"/>
+  <circle cx="600" cy="860" r="16" fill="#FFE9BF"/>
+  <path d="M600 876 L600 980" stroke="#120A28" stroke-width="8"/>
+
+  <rect y="960" width="1200" height="540" fill="url(#nStreet)"/>
+  <g filter="url(#glow)" opacity="0.55">
+    <rect x="90" y="1010" width="120" height="300" fill="#4A2F96"/>
+    <rect x="390" y="1040" width="100" height="250" fill="#5436A8"/>
+    <rect x="720" y="1010" width="120" height="300" fill="#4A2F96"/>
+    <rect x="1000" y="1040" width="110" height="250" fill="#5436A8"/>
+  </g>
+  <ellipse cx="600" cy="1030" rx="190" ry="46" fill="#FFC96B" opacity="0.22" filter="url(#glow)"/>
+  <g stroke="#C9B8FF" stroke-opacity="0.14" stroke-width="6">
+    <path d="M120 1260 H1080"/>
+    <path d="M80 1360 H1120"/>
+  </g>
+
+  <rect width="1200" height="1500" fill="url(#nVig)"/>
+  <rect width="1200" height="1500" filter="url(#g3)" opacity="0.55" style="mix-blend-mode:overlay"/>
+</svg>

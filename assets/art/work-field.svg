@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="Foggy field artwork">
+  <defs>
+    <linearGradient id="fSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F1EAFF"/>
+      <stop offset="0.6" stop-color="#D3C2FF"/>
+      <stop offset="1" stop-color="#B9A5FF"/>
+    </linearGradient>
+    <linearGradient id="fField" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6B50C9"/>
+      <stop offset="0.45" stop-color="#4A339B"/>
+      <stop offset="1" stop-color="#281758"/>
+    </linearGradient>
+    <radialGradient id="fSun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFF6DF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFF6DF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fBlur"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="fGrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="14"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.22"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1500" fill="url(#fSky)"/>
+  <circle cx="430" cy="430" r="260" fill="url(#fSun)"/>
+  <ellipse cx="600" cy="770" rx="760" ry="90" fill="#F5EEFF" opacity="0.85" filter="url(#fBlur)"/>
+
+  <rect y="760" width="1200" height="740" fill="url(#fField)"/>
+  <g stroke="#B9A5FF" stroke-opacity="0.22" stroke-width="4" fill="none">
+    <path d="M-20 840 Q 300 820 600 846 T 1220 836"/>
+    <path d="M-20 920 Q 320 896 640 924 T 1220 914"/>
+    <path d="M-20 1010 Q 340 984 680 1014 T 1220 1004"/>
+    <path d="M-20 1120 Q 360 1090 720 1124 T 1220 1112"/>
+    <path d="M-20 1250 Q 380 1218 760 1254 T 1220 1242"/>
+    <path d="M-20 1390 Q 400 1356 800 1394 T 1220 1382"/>
+  </g>
+
+  <g fill="#170C36">
+    <path d="M790 770 L790 620 M790 660 L742 590 M790 690 L836 616 M790 730 L856 688" stroke="#170C36" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="790" cy="600" rx="70" ry="52"/>
+    <ellipse cx="742" cy="586" rx="34" ry="24"/>
+    <ellipse cx="846" cy="606" rx="38" ry="26"/>
+  </g>
+
+  <ellipse cx="600" cy="780" rx="700" ry="40" fill="#EBE2FF" opacity="0.4" filter="url(#fBlur)"/>
+  <rect width="1200" height="1500" filter="url(#fGrain)" opacity="0.45" style="mix-blend-mode:overlay"/>
+</svg>

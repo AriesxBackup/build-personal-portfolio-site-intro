@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1400" role="img" aria-label="Coastal landscape artwork">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E3DAFF"/>
+      <stop offset="0.55" stop-color="#BBA5FF"/>
+      <stop offset="1" stop-color="#8E72F2"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#5B3FC4"/>
+      <stop offset="0.6" stop-color="#311C7A"/>
+      <stop offset="1" stop-color="#1B0E42"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE7B5"/>
+      <stop offset="0.45" stop-color="#FFC96B" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFC96B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.45" r="0.78">
+      <stop offset="0.55" stop-color="#1B0E42" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1B0E42" stop-opacity="0.55"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="26"/></filter>
+    <filter id="soft8"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="9"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.22"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1400" fill="url(#sky)"/>
+  <circle cx="820" cy="360" r="300" fill="url(#sun)"/>
+
+  <g filter="url(#soft)" opacity="0.6">
+    <path d="M-60 900 L180 640 L340 830 L520 700 L700 900 L900 760 L1080 900 L1260 820 L1260 980 L-60 980 Z" fill="#6E52D6"/>
+  </g>
+
+  <rect y="880" width="1200" height="520" fill="url(#sea)"/>
+
+  <g stroke="#C9B8FF" stroke-opacity="0.32" stroke-width="3" fill="none">
+    <path d="M-20 960 Q 150 940 320 962 T 660 958 T 1000 966 T 1240 956"/>
+    <path d="M-20 1030 Q 180 1008 360 1032 T 720 1026 T 1060 1036 T 1240 1024"/>
+    <path d="M-20 1110 Q 200 1086 400 1112 T 780 1106 T 1120 1116 T 1240 1104"/>
+    <path d="M-20 1200 Q 220 1174 440 1202 T 840 1196 T 1180 1206 T 1240 1196"/>
+  </g>
+
+  <g filter="url(#soft8)">
+    <path d="M-40 1400 L-40 900 L120 830 L260 930 L340 1400 Z" fill="#150A33"/>
+    <path d="M1240 1400 L1240 960 L1120 900 L1010 1000 L980 1400 Z" fill="#1A0D3C"/>
+  </g>
+
+  <ellipse cx="640" cy="905" rx="420" ry="26" fill="#DCCFFF" opacity="0.28" filter="url(#soft8)"/>
+  <rect width="1200" height="1400" fill="url(#vig)"/>
+  <rect width="1200" height="1400" filter="url(#grain)" opacity="0.5" style="mix-blend-mode:overlay"/>
+</svg>

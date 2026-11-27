@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="Wet stones and surf artwork">
+  <defs>
+    <linearGradient id="sSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D8CCFF"/>
+      <stop offset="1" stop-color="#9E84FF"/>
+    </linearGradient>
+    <linearGradient id="sSea" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#6A4FD4"/>
+      <stop offset="0.35" stop-color="#4A31A6"/>
+      <stop offset="0.7" stop-color="#2A1866"/>
+      <stop offset="1" stop-color="#170C36"/>
+    </linearGradient>
+    <radialGradient id="sVig" cx="0.5" cy="0.45" r="0.8">
+      <stop offset="0.5" stop-color="#140A30" stop-opacity="0"/>
+      <stop offset="1" stop-color="#140A30" stop-opacity="0.5"/>
+    </radialGradient>
+    <radialGradient id="wet" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#C9B8FF" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#C9B8FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="g2">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="21"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.24"/></feComponentTransfer>
+    </filter>
+    <filter id="blur18"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="softRock"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+
+  <rect width="1200" height="1500" fill="url(#sSky)"/>
+  <rect y="420" width="1200" height="1080" fill="url(#sSea)"/>
+
+  <g stroke="#E6DCFF" stroke-opacity="0.45" fill="none" stroke-width="5" stroke-linecap="round">
+    <path d="M-20 690 Q 180 664 400 694 T 820 688 T 1220 698"/>
+    <path d="M-20 736 Q 220 712 460 738 T 880 732 T 1220 742"/>
+  </g>
+  <ellipse cx="600" cy="706" rx="540" ry="40" fill="#EFE7FF" opacity="0.55" filter="url(#blur18)"/>
+
+  <g filter="url(#blur18)" opacity="0.9">
+    <ellipse cx="260" cy="1080" rx="320" ry="170" fill="#2B1A5E"/>
+    <ellipse cx="880" cy="1200" rx="380" ry="200" fill="#241450"/>
+    <ellipse cx="620" cy="940" rx="260" ry="120" fill="#3B2780"/>
+  </g>
+
+  <g filter="url(#softRock)">
+    <ellipse cx="300" cy="1120" rx="250" ry="150" fill="#241450"/>
+    <ellipse cx="880" cy="1240" rx="300" ry="170" fill="#1B0F3D"/>
+    <ellipse cx="620" cy="1010" rx="200" ry="100" fill="#31206A"/>
+    <ellipse cx="960" cy="960" rx="130" ry="80" fill="#3B2780"/>
+    <ellipse cx="260" cy="1380" rx="340" ry="190" fill="#140A30"/>
+    <ellipse cx="760" cy="1400" rx="300" ry="160" fill="#170C36"/>
+  </g>
+
+  <ellipse cx="300" cy="1080" rx="150" ry="44" fill="url(#wet)" opacity="0.9"/>
+  <ellipse cx="860" cy="1190" rx="170" ry="48" fill="url(#wet)" opacity="0.65"/>
+  <ellipse cx="620" cy="990" rx="90" ry="28" fill="url(#wet)" opacity="0.5"/>
+
+  <rect width="1200" height="1500" fill="url(#sVig)"/>
+  <rect width="1200" height="1500" filter="url(#g2)" opacity="0.5" style="mix-blend-mode:overlay"/>
+</svg>

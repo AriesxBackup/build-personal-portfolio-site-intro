@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="Empty room with window light artwork">
+  <defs>
+    <linearGradient id="rWall" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#3B2578"/>
+      <stop offset="1" stop-color="#1E1145"/>
+    </linearGradient>
+    <linearGradient id="rGlow" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#FFF6DE"/>
+      <stop offset="0.6" stop-color="#FFD79B"/>
+      <stop offset="1" stop-color="#F3B871"/>
+    </linearGradient>
+    <linearGradient id="rFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A1860"/>
+      <stop offset="1" stop-color="#150A33"/>
+    </linearGradient>
+    <filter id="rGrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="31"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.22"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1500" fill="url(#rWall)"/>
+  <rect y="1020" width="1200" height="480" fill="url(#rFloor)"/>
+  <path d="M0 1020 H1200" stroke="#0E0626" stroke-opacity="0.35" stroke-width="4"/>
+
+  <g>
+    <rect x="700" y="200" width="360" height="520" rx="6" fill="url(#rGlow)"/>
+    <path d="M700 460 H1060 M880 200 V720" stroke="#2A1860" stroke-opacity="0.55" stroke-width="10"/>
+    <rect x="690" y="190" width="380" height="540" rx="8" fill="none" stroke="#120829" stroke-opacity="0.5" stroke-width="10"/>
+  </g>
+
+  <g opacity="0.18" fill="#FFE3B0">
+    <path d="M700 720 L1060 720 L820 1500 L300 1500 Z"/>
+  </g>
+
+  <g fill="#140A30">
+    <rect x="192" y="700" width="16" height="270" rx="7"/>
+    <rect x="192" y="700" width="128" height="16" rx="7"/>
+    <rect x="168" y="862" width="196" height="18" rx="8"/>
+    <rect x="168" y="880" width="16" height="140" rx="7"/>
+    <rect x="344" y="880" width="16" height="140" rx="7"/>
+    <rect x="228" y="880" width="12" height="128" rx="6"/>
+  </g>
+
+  <rect width="1200" height="1500" fill="#0E0626" opacity="0.1"/>
+  <rect width="1200" height="1500" filter="url(#rGrain)" opacity="0.5" style="mix-blend-mode:overlay"/>
+</svg>
